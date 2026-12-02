@@ -1,342 +1,271 @@
-<div align="center">
+# 👋 Hey, I'm Soham Mandal!
 
-<!-- HEADER -->
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=Soham%20Mandal&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20%7C%20Full%20Stack%20%7C%20Generative%20AI&descAlignY=60&descSize=18" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1D4ED8,100:06B6D4&height=220&section=header&text=Soham%20Mandal&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20AI%20%7C%20Full%20Stack&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,40:1D4ED8,100:06B6D4\&height=220\&section=header\&text=Soham%20Mandal\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Building%20Intelligent%20Systems%20%7C%20AI%20%7C%20Full%20Stack\&descAlignY=60\&descSize=16)" width="100%"/>
 
-# Hi 👋, I'm Soham Mandal
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=AI%2FML+Developer+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%8C%90;Generative+AI+Enthusiast+%F0%9F%A7%A0;Exploring+Agentic+AI+%26+RAG+%F0%9F%9A%80;Turning+Ideas+Into+Real+Products+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=06B6D4\&center=true\&vCenter=true\&width=650\&lines=AI%2FML+Developer+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%8C%90;Generative+AI+Enthusiast+%F0%9F%A7%A0;Exploring+Agentic+AI+%26+RAG+%F0%9F%9A%80;Turning+Ideas+Into+Real+Products+%E2%9C%A8)" alt="Typing SVG"/>
+\</a>
 
-### 🤖 AI/ML Developer | 🌐 Full-Stack Developer | 🧠 GenAI Enthusiast
+\<br/>
 
-<p>
-  Building intelligent systems, scalable web applications, and AI-powered products.
-</p>
+\<p>
+\<a href="[https://github.com/so8-ham](https://github.com/so8-ham)">
+\<img src="[https://komarev.com/ghpvc/?username=so8-ham&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=so8-ham\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)"/>
+\</a>
+\<a href="[https://github.com/so8-ham?tab=followers](https://github.com/so8-ham?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/so8-ham?style=for-the-badge&color=06B6D4&label=FOLLOWERS](https://img.shields.io/github/followers/so8-ham?style=for-the-badge\&color=06B6D4\&label=FOLLOWERS)"/>
+\</a>
+\<a href="[https://github.com/so8-ham?tab=repositories](https://github.com/so8-ham?tab=repositories)">
+\<img src="[https://img.shields.io/github/stars/so8-ham?style=for-the-badge&color=F59E0B&label=STARS](https://img.shields.io/github/stars/so8-ham?style=for-the-badge\&color=F59E0B\&label=STARS)"/>
+\</a>
+\</p>
 
-<br/>
-
-<a href="https://github.com/so8-ham">
-  <img src="https://komarev.com/ghpvc/?username=so8-ham&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile Views"/>
-</a>
-
-<a href="https://github.com/so8-ham?tab=followers">
-  <img src="https://img.shields.io/github/followers/so8-ham?label=Followers&style=for-the-badge&color=06B6D4" alt="Followers"/>
-</a>
-
-<a href="https://github.com/so8-ham?tab=repositories">
-  <img src="https://img.shields.io/github/stars/so8-ham?label=Stars&style=for-the-badge&color=F59E0B" alt="Stars"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
-# 👨‍💻 About Me
+## 🚀 About Me
+
+\<img align="right" alt="Coding Animation" width="300" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)"/>
 
 I'm **Soham Mandal**, a Computer Science student specializing in **Artificial Intelligence & Machine Learning** from India.
 
-I enjoy transforming ideas into real-world applications by combining **software engineering, machine learning, and generative AI**.
+I'm passionate about building intelligent applications that combine modern software engineering with the power of AI.
 
-### 🚀 My Main Interests
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 🧠 Building applications using Generative AI and LLMs.
+- 🔗 Learning Agentic AI, LangGraph and Multi-Agent Systems.
+- 🔎 Exploring Retrieval-Augmented Generation (RAG).
+- 🌐 Developing full-stack web applications.
+- 🧩 Practicing Data Structures & Algorithms.
+- 🚀 Turning innovative ideas into real-world products.
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Generative AI
-- 🔗 Agentic AI & Multi-Agent Systems
-- 🔎 Retrieval-Augmented Generation (RAG)
-- 🌐 Full-Stack Development
-- ⚡ Backend & API Development
-- 📊 Data Science
-- 🧩 Data Structures & Algorithms
-- 🔬 AI/ML Research
+**My philosophy:** Learn continuously, build consistently, and innovate fearlessly.
 
----
-
-# 🔭 What I'm Currently Working On
-
-🚀 **[Ideon](https://github.com/sohammandal606-ops/Ideon)**  
-An AI-powered startup analysis and builder platform.
-
-🧠 **Generative AI**  
-Exploring LLMs, RAG, LangChain, LangGraph and AI agents.
-
-🤖 **Multi-Agent Systems**  
-Experimenting with intelligent agents and agent collaboration.
-
-💻 **Full-Stack Applications**  
-Building scalable applications using modern web technologies.
-
-🧩 **DSA**  
-Improving algorithmic problem-solving and competitive programming skills.
+\<br clear="right"/>
 
 ---
 
-# 🛠️ Tech Stack
+## 🔭 What I'm Currently Building
 
-## 👨‍💻 Programming Languages
+\<table>
+\<tr>
+\<td width="50%">
 
-<p align="center">
+### 🚀 Ideon
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,html,css&perline=6"/>
+**AI-Powered Startup Builder**
 
-</p>
+Building an intelligent platform that analyzes startup ideas and generates structured business insights using AI agents.
 
----
+\<a href="[https://github.com/sohammandal606-ops/Ideon](https://github.com/sohammandal606-ops/Ideon)">Explore Repository →\</a>
 
-## 🤖 AI / Machine Learning
+\</td>
+\<td width="50%">
 
-<p align="center">
+### 🧠 Metamind
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&perline=6"/>
+**Conversational AI & RAG**
 
-</p>
+Exploring intelligent chatbot systems, document-based knowledge retrieval and LLM-powered applications.
 
-<p align="center">
+\<a href="[https://github.com/so8-ham/Metamind](https://github.com/so8-ham/Metamind)">Explore Repository →\</a>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Neural%20Networks-8E44AD?style=for-the-badge"/>
+\</td> \</tr> \<tr> \<td width="50%">
 
-</p>
+### 🤖 Agentic AI
 
----
+**Intelligent Multi-Agent Systems**
 
-## 🧠 Generative AI & Agentic AI
+Experimenting with autonomous agents, task orchestration and collaborative AI workflows.
 
-<p align="center">
+\</td>
+\<td width="50%">
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic%20AI-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Mistral%20AI-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+### 🌐 Full-Stack Development
 
-</p>
+**Scalable Web Applications**
 
----
+Building modern applications with React, Node.js, Express and MongoDB.
 
-## 🌐 Full-Stack Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,postgresql,redis,tailwind&perline=8"/>
-
-</p>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## ⚙️ Tools & Infrastructure
+## 🛠️ Tech Arsenal
 
-<p align="center">
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws,firebase,kafka&perline=9"/>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,javascript,html,css&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,javascript,html,css\&theme=dark)" />
+\</p>
 
-</p>
+### 🤖 AI / Machine Learning
 
----
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch\&theme=dark)"/>
+\</p>
 
-# ⭐ Featured Projects
+\<p align="center">
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>
+\</p>
 
-<table>
-<tr>
+### 🧠 Generative AI & Agentic AI
 
-<td width="50%">
+\<p align="center">
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge](https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge](https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Mistral_AI-000000?style=for-the-badge](https://img.shields.io/badge/Mistral_AI-000000?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/>
+\</p>
 
-## 🚀 Ideon
+### 🌐 Full-Stack Development
 
-### AI-Powered Startup Builder
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,postgresql,redis,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,postgresql,redis,tailwind\&theme=dark)"/>
+\</p>
 
-An intelligent platform designed to analyze startup ideas and generate structured business insights using AI agents.
+### ⚙️ Tools & Technologies
 
-**Tech Stack**
-
-`Python` `FastAPI` `LangGraph` `Mistral AI` `AI Agents`
-
-<a href="https://github.com/sohammandal606-ops/Ideon">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-## 🧠 Metamind
-
-### AI Chatbot / RAG Application
-
-An AI-powered application focused on conversational AI and knowledge retrieval.
-
-**Tech Stack**
-
-`Python` `Mistral AI` `RAG` `LangChain`
-
-<a href="https://github.com/so8-ham/Metamind">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-## 🎥 ConnectX
-
-### Real-Time Video Conferencing
-
-A real-time communication platform supporting video, audio and chat functionality.
-
-**Tech Stack**
-
-`MERN` `WebRTC` `Socket.io`
-
-<a href="https://github.com/so8-ham/ConnectX">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-## 🤖 Multi-Agent System
-
-### AI Research Project
-
-An experimental application exploring multi-agent workflows, intelligent task execution and AI research.
-
-**Tech Stack**
-
-`Python` `LLM` `AI Agents` `Research`
-
-<a href="https://github.com/so8-ham/Multi-Agent-System-Application">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-## 💼 HireHeaven
-
-### Recruitment Platform
-
-A full-stack recruitment platform designed around hiring and recruitment workflows.
-
-**Tech Stack**
-
-`MERN` `MongoDB` `REST API`
-
-<a href="https://github.com/so8-ham/HireHeaven">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-## 🧠 Mental Health Prediction
-
-### Machine Learning Application
-
-An ML application that predicts student mental-health-related outcomes using lifestyle, academic and stress-related features.
-
-**Tech Stack**
-
-`Python` `Scikit-Learn` `FastAPI` `Joblib`
-
-<a href="https://github.com/so8-ham/Menal-helth-prediction">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-</table>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws,firebase,kafka&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws,firebase,kafka\&theme=dark)"/>
+\</p>
 
 ---
 
-# 📊 GitHub Analytics
+## 🌟 Featured Projects
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=so8-ham&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" height="180"/>
+| Project                                                                                | Description                                      | Technologies                           |
+| :------------------------------------------------------------------------------------- | :----------------------------------------------- | :------------------------------------- |
+| 🚀 [**Ideon**](https://github.com/sohammandal606-ops/Ideon)                            | AI-powered startup analysis and builder platform | Python, FastAPI, LangGraph, Mistral AI |
+| 🧠 [**Metamind**](https://github.com/so8-ham/Metamind)                                 | Conversational AI and RAG application            | Python, LangChain, Mistral AI          |
+| 🎥 [**ConnectX**](https://github.com/so8-ham/ConnectX)                                 | Real-time video conferencing application         | MERN, WebRTC, Socket.io                |
+| 🤖 [**Multi-Agent System**](https://github.com/so8-ham/Multi-Agent-System-Application) | Intelligent multi-agent research application     | Python, LLM, AI Agents                 |
+| 💼 [**HireHeaven**](https://github.com/so8-ham/HireHeaven)                             | Full-stack recruitment platform                  | MERN, MongoDB, REST API                |
+| 🧬 [**Mental Health Prediction**](https://github.com/so8-ham/Menal-helth-prediction)   | ML-based student mental health prediction        | Python, Scikit-Learn, FastAPI          |
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=so8-ham&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=so8-ham&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
+\</div>
 
 ---
 
-# 📈 GitHub Contribution Activity
+## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=so8-ham&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=so8-ham&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=so8-ham\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&rank_icon=github)"/>
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=so8-ham&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=so8-ham\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
 
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=so8-ham&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=6" width="95%"/>
-
-</div>
+\</div>
 
 ---
 
-# 🐍 Contribution Snake
+## 🔥 Contribution Streak
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/so8-ham/so8-ham/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=so8-ham&theme=tokyonight&hide_border=true&border_radius=10](https://streak-stats.demolab.com?user=so8-ham\&theme=tokyonight\&hide_border=true\&border_radius=10)"/>
 
-</div>
+\</div>
 
 ---
 
-# 💻 Problem Solving
+## 📈 Contribution Graph
 
-I regularly practice:
+\<div align="center">
 
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=so8-ham&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=so8-ham\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=so8-ham&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=so8-ham\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%"/>
+
+\</div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/so8-ham/so8-ham/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/so8-ham/so8-ham/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" width="100%"/>
+
+\</div>
+
+---
+
+## 🧩 Problem Solving & Learning
+
+I believe consistent problem-solving is the foundation of becoming a better software engineer.
+
+- 💻 C++ & Python
 - 🧩 Data Structures & Algorithms
 - ⚡ Competitive Programming
-- 🧠 Algorithmic Problem Solving
-- 💻 C++
-- 🐍 Python
-- 🔎 LeetCode
-- 📚 GeeksforGeeks
+- 🔎 LeetCode & GeeksforGeeks
+- 🏗️ Problem-Solving & System Design
 
-### Current Focus
+### 🎯 My Learning Roadmap
 
 ```text
-Data Structures
-       ↓
-Algorithms
-       ↓
-Problem Solving
-       ↓
-System Design
-       ↓
-AI / ML Engineering
+        Data Structures & Algorithms
+                    |
+                    ▼
+          Advanced Problem Solving
+                    |
+                    ▼
+            Full-Stack Engineering
+                    |
+                    ▼
+          Machine Learning & AI
+                    |
+                    ▼
+             Generative AI
+                    |
+                    ▼
+          Agentic AI & RAG Systems
+                    |
+                    ▼
+          Building Intelligent Products
+```
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, collaborating on innovative projects, exploring new technologies and learning from the developer community.
+
+\<div align="center">
+
+\<a href="[https://github.com/so8-ham](https://github.com/so8-ham)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+### 💡 "Code. Create. Innovate. Repeat."
+
+**Thanks for visiting my profile! Let's build something amazing together.** 🚀
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:2563EB,100:020617\&height=120\&section=footer)" width="100%"/>
+
+\</div>
